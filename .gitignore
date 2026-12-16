@@ -1,0 +1,16 @@
+/build/
+/dist/
+/runtime/generated/
+__pycache__/
+*.iso
+*.gcm
+*.ciso
+*.gcz
+*.dol
+*.rel
+*.raw
+*.gci
+*.gpr
+*.rep/
+/profiles/
+/sessions/

@@ -1,0 +1,6 @@
+[submodule "gcnllr"]
+	path = gcnllr
+	url = https://github.com/mstan/gcnllr.git
+[submodule "third_party/prime"]
+	path = third_party/prime
+	url = https://github.com/encounter/prime.git

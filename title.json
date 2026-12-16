@@ -1,0 +1,67 @@
+{
+  "name": "Metroid Prime",
+  "disc_id": "GM8E01",
+  "disc_number": 0,
+  "revision": 0,
+  "disc_size": 1459978240,
+  "rel_count": 1,
+  "disc_sha256": "c49a86d7b61abdaa3fdd6966bed30a72fd28f18a0aa48c02f1d5269ab80ef68c",
+  "dol_sha256": "777a830a38a1d20711698567ff8958fb4fe7241a723f4a18e2355950d79fc856",
+  "dol_sha1": "949c5ed7368aef547e0b0db1c3678f466e2afbff",
+  "annotation_repository": "https://github.com/encounter/prime",
+  "annotation_commit": "a2c201d5647a3d64d75aa772e10ff76f9c1f8fbe",
+  "annotation_config": "config/GM8E01_00/config.yml",
+  "annotation_overlay": true,
+  "annotation_extents": {
+    "NESemuP.rel": {
+      "ksNesEmuFrameAsm__FP18ksNesCommonWorkObjP13ksNesStateObj": ["0x1bc4", "0x33f4"]
+    }
+  },
+  "application": {
+    "executable": "Metroid Prime",
+    "profile_name": "Metroid Prime",
+    "receipt": "prime-build.json",
+    "players": 1,
+    "widescreen": false,
+    "native_fps": 60,
+    "internal_scale": 1,
+    "interpolation_fps": 60
+  },
+  "function_native": {
+    "replay_pad_read": "0x80386778",
+    "os_link": "0x80382190",
+    "os_unlink": "0x80382624",
+    "timebase_wait": "0",
+    "wait_digest": "0",
+    "clock_digest": "0",
+    "thread_save": "0x803849C4",
+    "thread_rfi": "0x8037F5D8"
+  },
+  "build": {
+    "recipe": "function-native",
+    "rel_alternates": {
+      "NESemu.rel": "NESemuP.rel",
+      "NESemuD.rel": "NESemuP.rel"
+    },
+    "annotations": "third_party/prime",
+    "function_arguments": [
+      "function_native.replay_pad_read",
+      "function_native.os_link",
+      "function_native.os_unlink",
+      "function_native.timebase_wait",
+      "function_native.wait_digest",
+      "function_native.clock_digest",
+      "function_native.thread_save",
+      "function_native.thread_rfi"
+    ],
+    "selections": {
+      "function_stack_spans": true,
+      "service_stack": "native-memory",
+      "memory_cache": "visible",
+      "gx_copies": "gpu-owned",
+      "gx_frame_packets": true,
+      "gx_one_copy": true,
+      "persistent_geometry": true
+    }
+  }
+}
