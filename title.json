@@ -22,6 +22,7 @@
     "profile_name": "Metroid Prime",
     "receipt": "prime-build.json",
     "players": 1,
+    "pipeline_manifest": "pipelines.json",
     "widescreen": true,
     "native_fps": 60,
     "internal_scale": 2,
@@ -40,6 +41,14 @@
       "down": {"label": "Ice Beam", "group": "Beams", "bindings": "key:32"},
       "left": {"label": "Plasma Beam", "group": "Beams", "bindings": "key:33"}
     }
+  },
+  "native_frame_wait": {
+    "caller": "0x8030BAC0",
+    "call": "0x8030BAF0",
+    "callee": "0x80384B1C",
+    "pending": "0x805A93CC",
+    "run_queue": "0x805A9920",
+    "yield_sha256": "e1917fa5b4d776896c73e9b0204ea6665fcebc19598d9c09775d2f61cbc93e1e"
   },
   "function_native": {
     "replay_pad_read": "0x80386778",
