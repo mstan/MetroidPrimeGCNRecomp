@@ -10,9 +10,52 @@ Open **Metroid Prime**, select your original disc image and choose **Play**.
 The launcher verifies the image and remembers your selection. Keep the image
 available while playing. The game reads it without modifying it.
 
-The original presentation uses a 4:3 picture, 1x internal resolution and
-native timing. Assign a controller to Player 1 in Controls. Gameplay
+Assign a controller or Keyboard to Player 1 in Controls. Gameplay
 Diagnostics is available in Mods and records sessions by default.
+
+## Picture and motion
+
+New profiles start with Fit to screen, 2× internal resolution and the
+game's own frame rate. In Mods, choose a fixed 16:9, 21:9 or 32:9 view
+or leave Fit to screen selected to follow the window. Internal resolution
+can be set independently from 1× to 4×. Frame interpolation offers
+Display refresh and fixed rates including 120 fps. It generates display
+frames between updates without changing how often the game processes input.
+
+For the original picture, turn off Widescreen and Frame interpolation
+and select 1× internal resolution. The launcher remembers your choices.
+
+## Fusion Suit
+
+Enable **Fusion Suit** in Mods before Play to use the original bonus
+outfit without connecting a Game Boy Advance. This applies to new and
+existing games. Turn it off to use the suit preference on the memory card.
+The mod leaves the link status, equipment and other bonuses alone.
+
+## Mouse and keyboard
+
+Select Keyboard in Controls and enable Mouse + Keyboard in Mods. Click
+inside the game during play to capture the mouse. Press Esc to release it
+and adjust sensitivity. Use Mods for key bindings and Invert Y. To return
+to controller play, assign the gamepad to Player 1.
+
+| Action | Default input |
+| --- | --- |
+| Move and strafe | W A S D |
+| Look and jump | Mouse and Space |
+| Fire or charge, launch missile | Left and right mouse buttons |
+| Lock on, scan or grapple | Hold F or Shift |
+| Cycle available visors | Q and R or the two side buttons |
+| Power, Wave, Ice and Plasma Beams | 1, 2, 3 and 4 |
+| Enter or leave Morph Ball | Ctrl |
+| Bomb and Power Bomb | Left click and E |
+| Boost Ball | Hold Shift to charge, then release |
+| Spider Ball | Hold right mouse button |
+| Map and pause | Tab and Enter |
+| Navigate menus | W A S D |
+| Confirm and go back | Space or left click, Backspace or right click |
+
+Equipment becomes available through the game's normal progression.
 
 ## Building from source
 

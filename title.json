@@ -22,10 +22,24 @@
     "profile_name": "Metroid Prime",
     "receipt": "prime-build.json",
     "players": 1,
-    "widescreen": false,
+    "widescreen": true,
     "native_fps": 60,
-    "internal_scale": 1,
-    "interpolation_fps": 60
+    "internal_scale": 2,
+    "interpolation_fps": 60,
+    "mods": [
+      {
+        "id": "title.prime.fusion-suit",
+        "name": "Fusion Suit",
+        "description": "Wear the Metroid Fusion suit without linking a Game Boy Advance. Turn this off to follow the original save's suit setting."
+      }
+    ],
+    "mouse_help": "Assign Keyboard to Player 1. Click to capture, Esc for aim settings. WASD moves, Space jumps, F or Shift locks on or scans. Q and R cycle visors. Use 1-4 for beams and Ctrl for Morph Ball.",
+    "mouse_beams": {
+      "up": {"label": "Power Beam", "group": "Beams", "bindings": "key:30"},
+      "right": {"label": "Wave Beam", "group": "Beams", "bindings": "key:31"},
+      "down": {"label": "Ice Beam", "group": "Beams", "bindings": "key:32"},
+      "left": {"label": "Plasma Beam", "group": "Beams", "bindings": "key:33"}
+    }
   },
   "function_native": {
     "replay_pad_read": "0x80386778",
@@ -44,6 +58,11 @@
       "NESemuD.rel": "NESemuP.rel"
     },
     "annotations": "third_party/prime",
+    "hooks": "runtime/hooks.py",
+    "sources": {
+      "DR_NATIVE_KEYBOARD_MOUSE_SOURCE": "runtime/prime_input.c",
+      "DR_NATIVE_TITLE_HUD_SOURCE": "runtime/prime_view.c"
+    },
     "function_arguments": [
       "function_native.replay_pad_read",
       "function_native.os_link",
