@@ -1,5 +1,16 @@
 # Metroid Prime
 
+> [!WARNING]
+> **Early preview — playtesters wanted**
+>
+> This game boots and appears to run well, but hasn’t been tested from start to finish.
+>
+> We’re sharing the source to show what [gcnllr](https://github.com/mstan/gcnllr) can do and find early playtesters. Build from source or [join RAID](https://discord.gg/Ad9BwSzctP) to request a playtest build.
+
+![Metroid Prime gameplay](docs/preview/01-the-frigate-in-ultrawide.jpg)
+
+<a href="docs/preview/02-landing-on-tallon-iv.jpg"><img src="docs/preview/02-landing-on-tallon-iv.jpg" width="49%" alt="Metroid Prime — landing on tallon iv"></a> <a href="docs/preview/03-samus-in-orbit.jpg"><img src="docs/preview/03-samus-in-orbit.jpg" width="49%" alt="Metroid Prime — samus in orbit"></a>
+
 This project uses [gcnllr](https://github.com/mstan/gcnllr) to run the
 original GameCube game on Windows. It targets the USA disc, revision 0
 (`GM8E01`). Other revisions and the Wii games have different layouts.
@@ -91,3 +102,13 @@ Keep disc images, generated code, game data, profiles and memory cards out
 of Git. Original project files use the MIT license. Dependencies retain
 their own terms and attribution. Executables linking GPL components remain
 subject to the applicable GPL terms. See the engine's THIRD_PARTY.md.
+
+---
+
+<p align="center">
+  <sub><b>R.A.I.D. — Retro AI Development</b> · a Discord for AI-assisted retro reverse-engineering, decomp &amp; recomp</sub>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/Ad9BwSzctP"><img src=".github/raid-discord.png" alt="Join the Retro AI Development (R.A.I.D.) Discord" width="200"></a>
+</p>
